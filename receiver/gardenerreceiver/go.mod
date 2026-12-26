@@ -6,7 +6,7 @@ require (
 	github.com/gardener/gardener v1.155.1
 	github.com/gardener/gardener/pkg/apis v1.155.1
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/gomega v1.47.5
 	github.com/open-telemetry/opentelemetry-operator/apis v0.162.0
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.96.0
 	github.com/prometheus/client_golang v1.25.0
